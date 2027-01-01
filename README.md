@@ -9,10 +9,10 @@ My journey of learning Data Structures and Algorithms through LeetCode.
 
 | Difficulty | Problems Solved |
 |---|---:|
-| Easy | 28 |
-| Medium | 17 |
+| Easy | 29 |
+| Medium | 19 |
 | Hard | 1 |
-| Total | 46 |
+| Total | 49 |
 
 ## Topics
 - Arrays
